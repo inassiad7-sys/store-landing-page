@@ -1,0 +1,16 @@
+.hero-header {
+  background: url('hero2.jpg') center/cover no-repeat;
+  height: 90vh; /* prend presque toute la hauteur de la fenêtre */
+  display: flex;
+  align-items: center; /* centre verticalement */
+  justify-content: center; /* centre horizontalement */
+}
+
+.hero-content {
+  text-align: center;
+}
+
+.hero-header h1,
+.hero-header p {
+  text-shadow: 2px 2px 8px rgba(0,0,0,0.6); /* pour que le texte ressorte sur l'image */
+}
